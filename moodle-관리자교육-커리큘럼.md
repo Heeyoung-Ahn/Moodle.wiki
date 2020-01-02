@@ -17,4 +17,6 @@
   * Upload users
 * File management
   * 저장소 관리
-  * 
+  * 외부저장소
+* Important default site settings: 언어, 지역, 게스트 로그인, 비밀번호, 클론잡
+* Admin tips and tricks
