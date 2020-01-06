@@ -13,7 +13,7 @@
 * 압축풀기
 ## Start the webserver
 * Start Moodle.exe 실행
-* Apache WebServer 및 MySQL DBServer 실행
+* Apache WebServer 및 MariaDB DBServer 실행
 ## start Moodle installation
 * 웹서버를 실행시키고 웹브라우저에서 'http://127.0.0.1' 연결
 * Set Language
