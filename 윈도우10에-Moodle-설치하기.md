@@ -21,3 +21,17 @@
 * Set Database Port: 3306
 * Set Admin Account
 * Set Front Page
+***
+## 설치 삭제하기
+> 참조: <https://docs.moodle.org/38/en/Installation_FAQ>
+* Open cmd.exe and navigate to this directory within your installation directory  
+  `server/mysql/bin`
+* Run this command, replacing USERNAME with your database username (the default is "root") and DATABASE with your database name (the default is "moodle")  
+  `mysqladmin.exe -u USERNAME -p drop DATABASE`  
+  `mysqladmin.exe -u root -p drop moodle`
+* Enter your database password at the prompt (the default is "" [blank]).
+* Enter "y" to confirm the database drop.
+* Delete the moodledata directory.  
+If you, or your users, have uploaded materials into this directory take a copy of these before deleting this directory
+* Delete the moodle directory itself.  
+This will delete all of the moodle PHP script files
