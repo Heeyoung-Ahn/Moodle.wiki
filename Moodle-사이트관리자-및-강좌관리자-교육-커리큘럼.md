@@ -15,3 +15,26 @@
 > ***과제***
 * 본인 PC에 윈도우용 무들 설치하기(3.8+)
 * Admin quick guide 숙지하기
+
+## Admin quick guide
+* Front(Home) page setting
+* Changing the look of your site
+  ** 플러그인 설치
+  ** 테마 선택
+  ** 테마 설정
+* Adding courses
+  ** 카테고리 설계
+  ** 백업 및 복구
+  ** 표준강좌설정
+  ** 기본강좌
+* Adding users
+  ** 회원관리 파일 운영
+  ** 회원인증
+  ** 강좌등록
+  ** Upload users
+* File management
+  ** 저장소관리
+  ** 외부저장소
+* Important default site settings
+  ** 언어, 지역, 게스트 로그인, 비밀번호, 클론잡
+* Admin tips and tricks
