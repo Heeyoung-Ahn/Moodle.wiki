@@ -38,3 +38,15 @@
 * Important default site settings
   ** 언어, 지역, 게스트 로그인, 비밀번호, 클론잡
 * Admin tips and tricks
+
+## Detail Setting
+* 뱃지 설정
+* 사용자 역할 정의
+* 성적/출력 설정
+* 플러그인 관리
+  ** 플러그인 설치/관리
+  ** 메세지 출력 관리
+  ** Atto HTML Editor 설정
+  ** 블록 관리
+
+* 
