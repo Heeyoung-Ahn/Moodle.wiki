@@ -48,3 +48,11 @@
   * 메세지 출력 관리
   * Atto HTML Editor 설정
   * 블록 관리
+
+# *강좌관리자(교사) 교육*
+## Teacher quick guide
+* Course set up
+* Course enrolment
+* Grading
+* Tracking progress
+* Restricting access
