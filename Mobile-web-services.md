@@ -4,5 +4,5 @@
   > 무들 메시징 서버를 사용하기 위해서는 사이트를 무들에 등록해야 함
 ***
 ## 매뉴얼
-* Enabling mobile web services
-** In Administration > Site administration > Mobile app > Mobile settings
+* Enabling mobile web services  
+  * In Administration > Site administration > Mobile app > Mobile settings
