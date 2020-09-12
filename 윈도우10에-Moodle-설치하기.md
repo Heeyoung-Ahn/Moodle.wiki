@@ -12,7 +12,7 @@
 * [다운로드 페이지](https://download.moodle.org/windows/)
 * 압축풀기
 ## Start the webserver
-* Start Moodle.exe 실행
+* Start Moodle.exe 실행(웹서버 실행)
 * Apache WebServer 및 MariaDB DBServer 실행
 ## start Moodle installation
 * 웹서버를 실행시키고 웹브라우저에서 'http://127.0.0.1' 연결
