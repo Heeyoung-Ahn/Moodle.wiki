@@ -23,7 +23,7 @@
 * Set Front Page
 ***
 ## 설치 삭제하기
-> 참조: <https://docs.moodle.org/38/en/Installation_FAQ>
+> 참조: <https://docs.moodle.org/39/en/Installation_FAQ>
 * Open cmd.exe and navigate to this directory within your installation directory  
   `server/mysql/bin`
 * Run this command, replacing USERNAME with your database username (the default is "root") and DATABASE with your database name (the default is "moodle")  
