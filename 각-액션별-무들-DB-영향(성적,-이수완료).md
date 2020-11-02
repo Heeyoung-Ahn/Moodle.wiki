@@ -36,6 +36,6 @@
 
 |구분|성적 DB|이수완료 DB|등록관련 DB|
 |:---:|:---:|:---:|:---:|
-|강좌 초기화 시|mdl_grade_grades테이블에서 레코드 삭제됨|영향 없음|mdl_user_enrolments테이블에서 레코드 삭제됨|
-|초기화된 강좌에 재등록시|mdl_grade_grades테이블에 레코드 복원됨(단, 과제성적만 남아 있음)|영향 없음|mdl_user_enrolments테이블에서 신규 등록됨|
-|강좌 삭제 시|mdl_grade_grades테이블에 레코드 삭제됨|mdl_course_modules_completion테이블에서 레코드 삭제됨|mdl_user_enrolments테이블에서 레코드 삭제됨|
+|강좌 **초기화 시**|mdl_grade_grades테이블에서 레코드 삭제됨|영향 없음|mdl_user_enrolments테이블에서 레코드 삭제됨|
+|초기화된 강좌에 **학생 재등록 시**|mdl_grade_grades테이블에 레코드 복원됨(단, 과제성적만 남아 있음)|영향 없음|mdl_user_enrolments테이블에서 신규 등록됨|
+|강좌 **삭제 시**|mdl_grade_grades테이블에 레코드 삭제됨|mdl_course_modules_completion테이블에서 레코드 삭제됨|mdl_user_enrolments테이블에서 레코드 삭제됨|
